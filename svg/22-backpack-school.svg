@@ -1,21 +1,17 @@
-<svg width="28" height="36" viewBox="0 0 28 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g transform="translate(-400 -250)">
-  <!-- Backpack body -->
-  <path fill-rule="evenodd" clip-rule="evenodd" d="M408.5 258.0L405.0 260.5L403.5 265.0L403.0 272.0L404.0 278.5L406.5 282.5L410.0 284.0L418.0 284.0L421.5 282.5L424.0 278.5L425.0 272.0L424.5 265.0L423.0 260.5L419.5 258.0L408.5 258.0" fill="#FFF4EB"/>
-  <path d="M408.8 257.5C406.5 258.2 404.2 260.0 403.0 262.5C401.8 265.0 401.5 268.5 401.8 272.0C402.1 275.5 403.2 279.0 405.0 281.5C406.8 284.0 409.5 285.5 412.5 286.0C415.5 286.5 418.8 286.0 421.2 284.5C423.6 283.0 425.5 280.0 426.2 277.0C426.9 274.0 426.5 270.0 425.8 267.0C425.1 264.0 423.8 261.5 421.8 259.5C419.8 257.5 417.0 257.0 414.5 257.0C412.0 257.0 409.5 257.5 408.5 258.0" stroke="#FFBC85" stroke-linecap="round"/>
-  <!-- Top handle/loop -->
-  <path d="M411.0 257.5C411.5 256.0 412.5 254.8 413.5 254.5C414.5 254.2 415.5 254.5 416.5 255.2C417.5 255.9 417.5 257.0 417.0 257.5" stroke="#FFBC85" stroke-linecap="round"/>
-  <!-- Front pocket -->
-  <path d="M408.0 271.0C408.5 273.5 409.5 277.0 411.0 279.0C412.5 281.0 414.5 281.5 416.5 281.0C418.5 280.5 420.0 278.5 420.5 276.5C421.0 274.5 420.5 272.0 420.0 270.5" stroke="#FFBC85" stroke-width="0.5" stroke-linecap="round"/>
-  <path d="M408.0 271.0C410.5 270.5 414.0 270.2 417.0 270.2C420.0 270.2 420.5 270.5 420.0 270.5" stroke="#FFBC85" stroke-width="0.5" stroke-linecap="round"/>
-  <!-- Pocket flap/zipper -->
-  <path d="M410.5 271.0C412.0 270.8 414.5 270.5 416.5 270.8C418.5 271.1 419.5 271.5 419.5 271.8" stroke="#FFBC85" stroke-width="0.3" stroke-linecap="round"/>
-  <!-- Zipper pull -->
-  <path d="M413.5 271.0L413.5 272.5" stroke="#FFBC85" stroke-width="0.4" stroke-linecap="round"/>
-  <!-- Straps -->
-  <path d="M407.5 260.0C406.5 262.0 405.5 266.0 405.0 270.0C404.5 274.0 404.5 278.0 405.0 280.5" stroke="#FFBC85" stroke-width="0.4" stroke-linecap="round"/>
-  <path d="M420.5 260.0C421.5 262.0 422.5 266.0 423.0 270.0C423.5 274.0 423.5 278.0 423.0 280.5" stroke="#FFBC85" stroke-width="0.4" stroke-linecap="round"/>
-  <!-- Small detail lines on body -->
-  <path d="M409.5 262.0C411.5 261.5 414.0 261.2 416.5 261.5C419.0 261.8 420.5 262.5 420.0 262.5" stroke="#FFBC85" stroke-width="0.3" stroke-linecap="round"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 36.30 36.30" fill="none">
+<path d="M 12.75 5.30 C 10.45 6.00 8.15 7.80 6.95 10.30 C 5.75 12.80 5.45 16.30 5.75 19.80 C 6.05 23.30 7.15 26.80 8.95 29.30 C 10.75 31.80 13.45 33.30 16.45 33.80 C 19.45 34.30 22.75 33.80 25.15 32.30 C 27.55 30.80 29.45 27.80 30.15 24.80 C 30.85 21.80 30.45 17.80 29.75 14.80 C 29.05 11.80 27.75 9.30 25.75 7.30 C 23.75 5.30 20.95 4.80 18.45 4.80 C 15.95 4.80 13.45 5.30 12.45 5.80" stroke="#FFBC85" stroke-linecap="round" />
+  
+  <path d="M 14.95 5.30 C 15.45 3.80 16.45 2.60 17.45 2.30 C 18.45 2.00 19.45 2.30 20.45 3.00 C 21.45 3.70 21.45 4.80 20.95 5.30" stroke="#FFBC85" stroke-linecap="round" />
+  
+  <path d="M 11.95 18.80 C 12.45 21.30 13.45 24.80 14.95 26.80 C 16.45 28.80 18.45 29.30 20.45 28.80 C 22.45 28.30 23.95 26.30 24.45 24.30 C 24.95 22.30 24.45 19.80 23.95 18.30" stroke="#FFBC85" stroke-width="0.5" stroke-linecap="round" />
+  <path d="M 11.95 18.80 C 14.45 18.30 17.95 18.00 20.95 18.00 C 23.95 18.00 24.45 18.30 23.95 18.30" stroke="#FFBC85" stroke-width="0.5" stroke-linecap="round" />
+  
+  <path d="M 14.45 18.80 C 15.95 18.60 18.45 18.30 20.45 18.60 C 22.45 18.90 23.45 19.30 23.45 19.60" stroke="#FFBC85" stroke-width="0.3" stroke-linecap="round" />
+  
+  <path d="M 17.45 18.80 L 17.45 20.30" stroke="#FFBC85" stroke-width="0.4" stroke-linecap="round" />
+  
+  <path d="M 11.45 7.80 C 10.45 9.80 9.45 13.80 8.95 17.80 C 8.45 21.80 8.45 25.80 8.95 28.30" stroke="#FFBC85" stroke-width="0.4" stroke-linecap="round" />
+  <path d="M 24.45 7.80 C 25.45 9.80 26.45 13.80 26.95 17.80 C 27.45 21.80 27.45 25.80 26.95 28.30" stroke="#FFBC85" stroke-width="0.4" stroke-linecap="round" />
+  
+  <path d="M 13.45 9.80 C 15.45 9.30 17.95 9.00 20.45 9.30 C 22.95 9.60 24.45 10.30 23.95 10.30" stroke="#FFBC85" stroke-width="0.3" stroke-linecap="round" />
 </svg>

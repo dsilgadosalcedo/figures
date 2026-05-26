@@ -1,23 +1,19 @@
-<svg width="26" height="34" viewBox="0 0 26 34" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g transform="translate(-50 -300)">
-  <!-- Clipboard body -->
-  <path fill-rule="evenodd" clip-rule="evenodd" d="M54.5 306.0L54.2 330.5L73.8 330.5L74.0 306.0L54.5 306.0" fill="white"/>
-  <path d="M54.8 305.5C57.5 305.2 65.0 305.0 69.5 305.2C74.0 305.4 74.5 305.8 74.8 307.0C75.1 308.2 75.0 320.5 74.8 326.0C74.6 331.5 74.2 331.5 72.5 331.8C70.8 332.1 60.5 332.0 56.5 331.8C52.5 331.6 53.2 331.2 53.5 329.5C53.8 327.8 53.8 315.5 54.0 309.5C54.2 303.5 54.5 305.2 55.0 305.5" stroke="#FFBC85" stroke-linecap="round"/>
-  <!-- Clipboard clip at top -->
-  <path d="M59.5 305.5C59.8 304.2 60.5 303.0 61.5 302.5C62.5 302.0 64.0 302.0 65.0 302.5C66.0 303.0 66.5 304.0 66.8 305.0" stroke="#FFBC85" stroke-linecap="round"/>
-  <path d="M58.0 305.5C58.2 306.5 58.5 307.2 60.0 307.5C61.5 307.8 65.0 307.8 66.5 307.5C68.0 307.2 68.2 306.5 68.5 305.5" stroke="#FFBC85" stroke-linecap="round"/>
-  <!-- Checklist items -->
-  <!-- Item 1 - checked -->
-  <path d="M57.5 311.5L58.5 312.5L60.5 310.5" stroke="#A2F1A6" stroke-width="0.5" stroke-linecap="round"/>
-  <path d="M62.5 311.5C64.0 311.2 67.0 311.0 71.0 311.5" stroke="#FFBC85" stroke-width="0.3" stroke-linecap="round"/>
-  <!-- Item 2 - checked -->
-  <path d="M57.5 315.5L58.5 316.5L60.5 314.5" stroke="#A2F1A6" stroke-width="0.5" stroke-linecap="round"/>
-  <path d="M62.5 315.5C64.0 315.2 67.0 315.0 71.0 315.5" stroke="#FFBC85" stroke-width="0.3" stroke-linecap="round"/>
-  <!-- Item 3 - unchecked -->
-  <path d="M57.5 319.0L60.5 319.0L60.5 322.0L57.5 322.0L57.5 319.0" stroke="#FFBC85" stroke-width="0.4" stroke-linecap="round"/>
-  <path d="M62.5 320.5C64.0 320.2 67.0 320.0 71.0 320.5" stroke="#FFBC85" stroke-width="0.3" stroke-linecap="round"/>
-  <!-- Item 4 - unchecked -->
-  <path d="M57.5 324.0L60.5 324.0L60.5 327.0L57.5 327.0L57.5 324.0" stroke="#FFBC85" stroke-width="0.4" stroke-linecap="round"/>
-  <path d="M62.5 325.5C64.0 325.2 66.5 325.0 69.0 325.5" stroke="#FFBC85" stroke-width="0.3" stroke-linecap="round"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 34.10 34.10" fill="none">
+<path d="M 8.05 5.50 C 10.75 5.20 18.25 5.00 22.75 5.20 C 27.25 5.40 27.75 5.80 28.05 7.00 C 28.35 8.20 28.25 20.50 28.05 26.00 C 27.85 31.50 27.45 31.50 25.75 31.80 C 24.05 32.10 13.75 32.00 9.75 31.80 C 5.75 31.60 6.45 31.20 6.75 29.50 C 7.05 27.80 7.05 15.50 7.25 9.50 C 7.45 3.50 7.75 5.20 8.25 5.50" stroke="#FFBC85" stroke-linecap="round" />
+  
+  <path d="M 12.75 5.50 C 13.05 4.20 13.75 3.00 14.75 2.50 C 15.75 2.00 17.25 2.00 18.25 2.50 C 19.25 3.00 19.75 4.00 20.05 5.00" stroke="#FFBC85" stroke-linecap="round" />
+  <path d="M 11.25 5.50 C 11.45 6.50 11.75 7.20 13.25 7.50 C 14.75 7.80 18.25 7.80 19.75 7.50 C 21.25 7.20 21.45 6.50 21.75 5.50" stroke="#FFBC85" stroke-linecap="round" />
+  
+  
+  <path d="M 10.75 11.50 L 11.75 12.50 L 13.75 10.50" stroke="#A2F1A6" stroke-width="0.5" stroke-linecap="round" />
+  <path d="M 15.75 11.50 C 17.25 11.20 20.25 11.00 24.25 11.50" stroke="#FFBC85" stroke-width="0.3" stroke-linecap="round" />
+  
+  <path d="M 10.75 15.50 L 11.75 16.50 L 13.75 14.50" stroke="#A2F1A6" stroke-width="0.5" stroke-linecap="round" />
+  <path d="M 15.75 15.50 C 17.25 15.20 20.25 15.00 24.25 15.50" stroke="#FFBC85" stroke-width="0.3" stroke-linecap="round" />
+  
+  <path d="M 10.75 19.00 L 13.75 19.00 L 13.75 22.00 L 10.75 22.00 L 10.75 19.00" stroke="#FFBC85" stroke-width="0.4" stroke-linecap="round" />
+  <path d="M 15.75 20.50 C 17.25 20.20 20.25 20.00 24.25 20.50" stroke="#FFBC85" stroke-width="0.3" stroke-linecap="round" />
+  
+  <path d="M 10.75 24.00 L 13.75 24.00 L 13.75 27.00 L 10.75 27.00 L 10.75 24.00" stroke="#FFBC85" stroke-width="0.4" stroke-linecap="round" />
+  <path d="M 15.75 25.50 C 17.25 25.20 19.75 25.00 22.25 25.50" stroke="#FFBC85" stroke-width="0.3" stroke-linecap="round" />
 </svg>

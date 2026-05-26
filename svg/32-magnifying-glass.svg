@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24.00 24.00" fill="none">
+  
+  <path d="M 9.00 2.50 C 13.00 2.50 16.00 5.50 16.00 9.50 C 16.00 13.50 13.00 16.50 9.00 16.50 C 5.00 16.50 2.00 13.50 2.00 9.50 C 2.00 5.50 5.00 2.50 9.00 2.50 Z" stroke="#FFDAD6" stroke-linecap="round" />
+  
+  
+  <path d="M 5.00 7.50 C 6.00 5.50 8.00 4.50 10.00 4.50" stroke="#FFDAD6" stroke-width="0.5" stroke-linecap="round" />
+  
+  
+  <path d="M 14.00 14.50 L 20.00 20.50" stroke="#FFDAD6" stroke-linecap="round" />
+  <path d="M 15.00 13.50 L 21.00 19.50" stroke="#FFDAD6" stroke-linecap="round" />
+  <path d="M 20.00 20.50 C 21.00 21.50 22.00 20.50 21.00 19.50" stroke="#FFDAD6" stroke-linecap="round" />
+  <path d="M 14.00 14.50 C 13.00 13.50 14.00 12.50 15.00 13.50" stroke="#FFDAD6" stroke-linecap="round" />
+  
+  
+  <path d="M 16.00 17.50 L 18.00 15.50" stroke="#FFDAD6" stroke-width="0.5" stroke-linecap="round" />
+  <path d="M 17.00 18.50 L 19.00 16.50" stroke="#FFDAD6" stroke-width="0.5" stroke-linecap="round" />
+  <path d="M 18.00 19.50 L 20.00 17.50" stroke="#FFDAD6" stroke-width="0.5" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,147 @@
+[
+  {
+    "slug": "blue-blob-egg",
+    "label": "blue blob egg",
+    "exportName": "BlueBlobEggIcon"
+  },
+  {
+    "slug": "purple-starburst",
+    "label": "purple starburst",
+    "exportName": "PurpleStarburstIcon"
+  },
+  {
+    "slug": "black-asterisk",
+    "label": "black asterisk",
+    "exportName": "BlackAsteriskIcon"
+  },
+  {
+    "slug": "blue-rain-lines",
+    "label": "blue rain lines",
+    "exportName": "BlueRainLinesIcon"
+  },
+  {
+    "slug": "green-star",
+    "label": "green star",
+    "exportName": "GreenStarIcon"
+  },
+  {
+    "slug": "pink-diamond-rings",
+    "label": "pink diamond rings",
+    "exportName": "PinkDiamondRingsIcon"
+  },
+  {
+    "slug": "owl-creature",
+    "label": "owl creature",
+    "exportName": "OwlCreatureIcon"
+  },
+  {
+    "slug": "pencil-write",
+    "label": "pencil write",
+    "exportName": "PencilWriteIcon"
+  },
+  {
+    "slug": "open-book",
+    "label": "open book",
+    "exportName": "OpenBookIcon"
+  },
+  {
+    "slug": "graduation-cap",
+    "label": "graduation cap",
+    "exportName": "GraduationCapIcon"
+  },
+  {
+    "slug": "lightbulb-idea",
+    "label": "lightbulb idea",
+    "exportName": "LightbulbIdeaIcon"
+  },
+  {
+    "slug": "chalkboard",
+    "label": "chalkboard",
+    "exportName": "ChalkboardIcon"
+  },
+  {
+    "slug": "school-bell",
+    "label": "school bell",
+    "exportName": "SchoolBellIcon"
+  },
+  {
+    "slug": "apple-teacher",
+    "label": "apple teacher",
+    "exportName": "AppleTeacherIcon"
+  },
+  {
+    "slug": "globe-world",
+    "label": "globe world",
+    "exportName": "GlobeWorldIcon"
+  },
+  {
+    "slug": "ruler-triangle",
+    "label": "ruler triangle",
+    "exportName": "RulerTriangleIcon"
+  },
+  {
+    "slug": "clipboard-checklist",
+    "label": "clipboard checklist",
+    "exportName": "ClipboardChecklistIcon"
+  },
+  {
+    "slug": "trophy-award",
+    "label": "trophy award",
+    "exportName": "TrophyAwardIcon"
+  },
+  {
+    "slug": "backpack-school",
+    "label": "backpack school",
+    "exportName": "BackpackSchoolIcon"
+  },
+  {
+    "slug": "microscope-science",
+    "label": "microscope science",
+    "exportName": "MicroscopeScienceIcon"
+  },
+  {
+    "slug": "abc-blocks",
+    "label": "abc blocks",
+    "exportName": "AbcBlocksIcon"
+  },
+  {
+    "slug": "calendar-schedule",
+    "label": "calendar schedule",
+    "exportName": "CalendarScheduleIcon"
+  },
+  {
+    "slug": "music-note",
+    "label": "music note",
+    "exportName": "MusicNoteIcon"
+  },
+  {
+    "slug": "scroll-diploma",
+    "label": "scroll diploma",
+    "exportName": "ScrollDiplomaIcon"
+  },
+  {
+    "slug": "school-building",
+    "label": "school building",
+    "exportName": "SchoolBuildingIcon"
+  },
+  {
+    "slug": "paint-palette",
+    "label": "paint palette",
+    "exportName": "PaintPaletteIcon"
+  },
+  {
+    "slug": "calculator",
+    "label": "calculator",
+    "exportName": "CalculatorIcon"
+  },
+  {
+    "slug": "stack-of-books",
+    "label": "stack of books",
+    "exportName": "StackOfBooksIcon"
+  },
+  {
+    "slug": "magnifying-glass",
+    "label": "magnifying glass",
+    "exportName": "MagnifyingGlassIcon"
+  }
+]

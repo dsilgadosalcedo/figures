@@ -1,7 +1,7 @@
 import type { ReactNode } from "react"
 import { ThemeToggle } from "./ThemeToggle"
 
-export type AppRoute = "figures" | "lucide"
+export type AppRoute = "figures" | "lucide" | "hand-drawn"
 
 type HeaderProps = {
   route: AppRoute
@@ -27,6 +27,13 @@ export function Header({ route, title, description, toolbar }: HeaderProps) {
           aria-current={route === "lucide" ? "page" : undefined}
         >
           Lucide animated
+        </a>
+        <a
+          href="#/hand-drawn"
+          className={`nav-link${route === "hand-drawn" ? " nav-link--active" : ""}`}
+          aria-current={route === "hand-drawn" ? "page" : undefined}
+        >
+          Hand-drawn animated
         </a>
       </nav>
       <h1>{title}</h1>

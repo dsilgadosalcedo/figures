@@ -1,17 +1,13 @@
-<svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g transform="translate(-700 -180)">
-  <!-- Triangle ruler body -->
-  <path fill-rule="evenodd" clip-rule="evenodd" d="M704.0 205.5L714.0 183.5L724.0 205.5L704.0 205.5" fill="#EDE7F6"/>
-  <path d="M704.2 205.8C707.5 199.0 710.5 192.5 713.5 184.0C716.5 192.5 719.0 198.0 723.5 205.8C717.0 206.0 710.5 206.0 704.5 205.8" stroke="#6965DB" stroke-linecap="round"/>
-  <!-- Inner triangle cutout -->
-  <path d="M709.5 203.0C711.0 199.5 712.5 196.0 714.0 192.5C715.5 196.0 717.0 199.5 718.5 203.0C715.5 203.2 712.5 203.2 709.5 203.0" stroke="#6965DB" stroke-width="0.4" stroke-linecap="round"/>
-  <!-- Ruler tick marks along left edge -->
-  <path d="M705.5 203.5L707.0 203.0M706.5 201.5L708.0 201.0M707.5 199.5L709.0 199.0M708.5 197.5L710.0 197.0M709.5 195.5L711.0 195.0M710.5 193.5L712.0 193.0M711.5 191.5L713.0 191.0" stroke="#6965DB" stroke-width="0.3" stroke-linecap="round"/>
-  <!-- Ruler tick marks along right edge -->
-  <path d="M722.5 203.5L721.0 203.0M721.5 201.5L720.0 201.0M720.5 199.5L719.0 199.0M719.5 197.5L718.0 197.0M718.5 195.5L717.0 195.0M717.5 193.5L716.0 193.0M716.5 191.5L715.0 191.0" stroke="#6965DB" stroke-width="0.3" stroke-linecap="round"/>
-  <!-- Bottom edge ticks -->
-  <path d="M707.0 205.5L707.0 204.0M710.0 205.5L710.0 204.0M713.0 205.5L713.0 204.0M716.0 205.5L716.0 204.0M719.0 205.5L719.0 204.0M722.0 205.5L722.0 204.0" stroke="#6965DB" stroke-width="0.3" stroke-linecap="round"/>
-  <!-- Small hole at top -->
-  <path d="M713.5 187.5C713.8 187.2 714.2 187.2 714.5 187.5C714.8 187.8 714.8 188.2 714.5 188.5C714.2 188.8 713.8 188.8 713.5 188.5C713.2 188.2 713.2 187.8 713.5 187.5" stroke="#6965DB" stroke-width="0.3" stroke-linecap="round"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 26.00 26.00" fill="none">
+<path d="M 3.35 23.80 C 6.65 17.00 9.65 10.50 12.65 2.00 C 15.65 10.50 18.15 16.00 22.65 23.80 C 16.15 24.00 9.65 24.00 3.65 23.80" stroke="#6965DB" stroke-linecap="round" />
+  
+  <path d="M 8.65 21.00 C 10.15 17.50 11.65 14.00 13.15 10.50 C 14.65 14.00 16.15 17.50 17.65 21.00 C 14.65 21.20 11.65 21.20 8.65 21.00" stroke="#6965DB" stroke-width="0.4" stroke-linecap="round" />
+  
+  <path d="M 4.65 21.50 L 6.15 21.00 M 5.65 19.50 L 7.15 19.00 M 6.65 17.50 L 8.15 17.00 M 7.65 15.50 L 9.15 15.00 M 8.65 13.50 L 10.15 13.00 M 9.65 11.50 L 11.15 11.00 M 10.65 9.50 L 12.15 9.00" stroke="#6965DB" stroke-width="0.3" stroke-linecap="round" />
+  
+  <path d="M 21.65 21.50 L 20.15 21.00 M 20.65 19.50 L 19.15 19.00 M 19.65 17.50 L 18.15 17.00 M 18.65 15.50 L 17.15 15.00 M 17.65 13.50 L 16.15 13.00 M 16.65 11.50 L 15.15 11.00 M 15.65 9.50 L 14.15 9.00" stroke="#6965DB" stroke-width="0.3" stroke-linecap="round" />
+  
+  <path d="M 6.15 23.50 L 6.15 22.00 M 9.15 23.50 L 9.15 22.00 M 12.15 23.50 L 12.15 22.00 M 15.15 23.50 L 15.15 22.00 M 18.15 23.50 L 18.15 22.00 M 21.15 23.50 L 21.15 22.00" stroke="#6965DB" stroke-width="0.3" stroke-linecap="round" />
+  
+  <path d="M 12.65 5.50 C 12.95 5.20 13.35 5.20 13.65 5.50 C 13.95 5.80 13.95 6.20 13.65 6.50 C 13.35 6.80 12.95 6.80 12.65 6.50 C 12.35 6.20 12.35 5.80 12.65 5.50" stroke="#6965DB" stroke-width="0.3" stroke-linecap="round" />
 </svg>

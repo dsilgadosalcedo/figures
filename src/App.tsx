@@ -7,9 +7,15 @@ const LucidePage = lazy(() =>
   import("./pages/LucidePage").then((m) => ({ default: m.LucidePage }))
 )
 
+const HandDrawnPage = lazy(() =>
+  import("./pages/HandDrawnPage").then((m) => ({ default: m.HandDrawnPage }))
+)
+
 function getRoute(): AppRoute {
   const hash = window.location.hash.replace(/^#\/?/, "").split("?")[0]
-  return hash === "lucide" ? "lucide" : "figures"
+  if (hash === "lucide") return "lucide"
+  if (hash === "hand-drawn") return "hand-drawn"
+  return "figures"
 }
 
 export function App() {
@@ -27,6 +33,14 @@ export function App() {
     return (
       <Suspense fallback={<p className="page-loading">Loading animated icons…</p>}>
         <LucidePage />
+      </Suspense>
+    )
+  }
+
+  if (route === "hand-drawn") {
+    return (
+      <Suspense fallback={<p className="page-loading">Loading animated icons…</p>}>
+        <HandDrawnPage />
       </Suspense>
     )
   }
