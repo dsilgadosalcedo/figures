@@ -1,0 +1,21 @@
+<svg width="28" height="36" viewBox="0 0 28 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(-400 -250)">
+  <!-- Backpack body -->
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M408.5 258.0L405.0 260.5L403.5 265.0L403.0 272.0L404.0 278.5L406.5 282.5L410.0 284.0L418.0 284.0L421.5 282.5L424.0 278.5L425.0 272.0L424.5 265.0L423.0 260.5L419.5 258.0L408.5 258.0" fill="#FFF4EB"/>
+  <path d="M408.8 257.5C406.5 258.2 404.2 260.0 403.0 262.5C401.8 265.0 401.5 268.5 401.8 272.0C402.1 275.5 403.2 279.0 405.0 281.5C406.8 284.0 409.5 285.5 412.5 286.0C415.5 286.5 418.8 286.0 421.2 284.5C423.6 283.0 425.5 280.0 426.2 277.0C426.9 274.0 426.5 270.0 425.8 267.0C425.1 264.0 423.8 261.5 421.8 259.5C419.8 257.5 417.0 257.0 414.5 257.0C412.0 257.0 409.5 257.5 408.5 258.0" stroke="#FFBC85" stroke-linecap="round"/>
+  <!-- Top handle/loop -->
+  <path d="M411.0 257.5C411.5 256.0 412.5 254.8 413.5 254.5C414.5 254.2 415.5 254.5 416.5 255.2C417.5 255.9 417.5 257.0 417.0 257.5" stroke="#FFBC85" stroke-linecap="round"/>
+  <!-- Front pocket -->
+  <path d="M408.0 271.0C408.5 273.5 409.5 277.0 411.0 279.0C412.5 281.0 414.5 281.5 416.5 281.0C418.5 280.5 420.0 278.5 420.5 276.5C421.0 274.5 420.5 272.0 420.0 270.5" stroke="#FFBC85" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M408.0 271.0C410.5 270.5 414.0 270.2 417.0 270.2C420.0 270.2 420.5 270.5 420.0 270.5" stroke="#FFBC85" stroke-width="0.5" stroke-linecap="round"/>
+  <!-- Pocket flap/zipper -->
+  <path d="M410.5 271.0C412.0 270.8 414.5 270.5 416.5 270.8C418.5 271.1 419.5 271.5 419.5 271.8" stroke="#FFBC85" stroke-width="0.3" stroke-linecap="round"/>
+  <!-- Zipper pull -->
+  <path d="M413.5 271.0L413.5 272.5" stroke="#FFBC85" stroke-width="0.4" stroke-linecap="round"/>
+  <!-- Straps -->
+  <path d="M407.5 260.0C406.5 262.0 405.5 266.0 405.0 270.0C404.5 274.0 404.5 278.0 405.0 280.5" stroke="#FFBC85" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M420.5 260.0C421.5 262.0 422.5 266.0 423.0 270.0C423.5 274.0 423.5 278.0 423.0 280.5" stroke="#FFBC85" stroke-width="0.4" stroke-linecap="round"/>
+  <!-- Small detail lines on body -->
+  <path d="M409.5 262.0C411.5 261.5 414.0 261.2 416.5 261.5C419.0 261.8 420.5 262.5 420.0 262.5" stroke="#FFBC85" stroke-width="0.3" stroke-linecap="round"/>
+</g>
+</svg>

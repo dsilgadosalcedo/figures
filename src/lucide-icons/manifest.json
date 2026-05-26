@@ -1,0 +1,2142 @@
+[
+  {
+    "slug": "a-arrow-down",
+    "label": "a arrow down",
+    "exportName": "AArrowDownIcon"
+  },
+  {
+    "slug": "a-arrow-up",
+    "label": "a arrow up",
+    "exportName": "AArrowUpIcon"
+  },
+  {
+    "slug": "accessibility",
+    "label": "accessibility",
+    "exportName": "AccessibilityIcon"
+  },
+  {
+    "slug": "activity",
+    "label": "activity",
+    "exportName": "ActivityIcon"
+  },
+  {
+    "slug": "air-vent",
+    "label": "air vent",
+    "exportName": "AirVentIcon"
+  },
+  {
+    "slug": "airplane",
+    "label": "airplane",
+    "exportName": "AirplaneIcon"
+  },
+  {
+    "slug": "airplay",
+    "label": "airplay",
+    "exportName": "AirplayIcon"
+  },
+  {
+    "slug": "alarm-clock",
+    "label": "alarm clock",
+    "exportName": "AlarmClockIcon"
+  },
+  {
+    "slug": "alarm-clock-check",
+    "label": "alarm clock check",
+    "exportName": "AlarmClockCheckIcon"
+  },
+  {
+    "slug": "alarm-clock-minus",
+    "label": "alarm clock minus",
+    "exportName": "AlarmClockMinusIcon"
+  },
+  {
+    "slug": "alarm-clock-plus",
+    "label": "alarm clock plus",
+    "exportName": "AlarmClockPlusIcon"
+  },
+  {
+    "slug": "alarm-smoke",
+    "label": "alarm smoke",
+    "exportName": "AlarmSmokeIcon"
+  },
+  {
+    "slug": "align-center",
+    "label": "align center",
+    "exportName": "AlignCenterIcon"
+  },
+  {
+    "slug": "align-horizontal",
+    "label": "align horizontal",
+    "exportName": "AlignHorizontalIcon"
+  },
+  {
+    "slug": "align-left",
+    "label": "align left",
+    "exportName": "AlignLeftIcon"
+  },
+  {
+    "slug": "align-right",
+    "label": "align right",
+    "exportName": "AlignRightIcon"
+  },
+  {
+    "slug": "align-vertical",
+    "label": "align vertical",
+    "exportName": "AlignVerticalIcon"
+  },
+  {
+    "slug": "ambulance",
+    "label": "ambulance",
+    "exportName": "AmbulanceIcon"
+  },
+  {
+    "slug": "angry",
+    "label": "angry",
+    "exportName": "AngryIcon"
+  },
+  {
+    "slug": "annoyed",
+    "label": "annoyed",
+    "exportName": "AnnoyedIcon"
+  },
+  {
+    "slug": "archive",
+    "label": "archive",
+    "exportName": "ArchiveIcon"
+  },
+  {
+    "slug": "arrow-big-down",
+    "label": "arrow big down",
+    "exportName": "ArrowBigDownIcon"
+  },
+  {
+    "slug": "arrow-big-down-dash",
+    "label": "arrow big down dash",
+    "exportName": "ArrowBigDownDashIcon"
+  },
+  {
+    "slug": "arrow-big-left",
+    "label": "arrow big left",
+    "exportName": "ArrowBigLeftIcon"
+  },
+  {
+    "slug": "arrow-big-left-dash",
+    "label": "arrow big left dash",
+    "exportName": "ArrowBigLeftDashIcon"
+  },
+  {
+    "slug": "arrow-big-right",
+    "label": "arrow big right",
+    "exportName": "ArrowBigRightIcon"
+  },
+  {
+    "slug": "arrow-big-right-dash",
+    "label": "arrow big right dash",
+    "exportName": "ArrowBigRightDashIcon"
+  },
+  {
+    "slug": "arrow-big-up",
+    "label": "arrow big up",
+    "exportName": "ArrowBigUpIcon"
+  },
+  {
+    "slug": "arrow-big-up-dash",
+    "label": "arrow big up dash",
+    "exportName": "ArrowBigUpDashIcon"
+  },
+  {
+    "slug": "arrow-down",
+    "label": "arrow down",
+    "exportName": "ArrowDownIcon"
+  },
+  {
+    "slug": "arrow-down-0-1",
+    "label": "arrow down 0 1",
+    "exportName": "ArrowDown01Icon"
+  },
+  {
+    "slug": "arrow-down-1-0",
+    "label": "arrow down 1 0",
+    "exportName": "ArrowDown10Icon"
+  },
+  {
+    "slug": "arrow-down-a-z",
+    "label": "arrow down a z",
+    "exportName": "ArrowDownAZIcon"
+  },
+  {
+    "slug": "arrow-down-left",
+    "label": "arrow down left",
+    "exportName": "ArrowDownLeftIcon"
+  },
+  {
+    "slug": "arrow-down-right",
+    "label": "arrow down right",
+    "exportName": "ArrowDownRightIcon"
+  },
+  {
+    "slug": "arrow-down-z-a",
+    "label": "arrow down z a",
+    "exportName": "ArrowDownZAIcon"
+  },
+  {
+    "slug": "arrow-left",
+    "label": "arrow left",
+    "exportName": "ArrowLeftIcon"
+  },
+  {
+    "slug": "arrow-right",
+    "label": "arrow right",
+    "exportName": "ArrowRightIcon"
+  },
+  {
+    "slug": "arrow-up",
+    "label": "arrow up",
+    "exportName": "ArrowUpIcon"
+  },
+  {
+    "slug": "arrow-up-left",
+    "label": "arrow up left",
+    "exportName": "ArrowUpLeftIcon"
+  },
+  {
+    "slug": "arrow-up-right",
+    "label": "arrow up right",
+    "exportName": "ArrowUpRightIcon"
+  },
+  {
+    "slug": "at-sign",
+    "label": "at sign",
+    "exportName": "AtSignIcon"
+  },
+  {
+    "slug": "atom",
+    "label": "atom",
+    "exportName": "AtomIcon"
+  },
+  {
+    "slug": "attach-file",
+    "label": "attach file",
+    "exportName": "AttachFileIcon"
+  },
+  {
+    "slug": "audio-lines",
+    "label": "audio lines",
+    "exportName": "AudioLinesIcon"
+  },
+  {
+    "slug": "axe",
+    "label": "axe",
+    "exportName": "AxeIcon"
+  },
+  {
+    "slug": "badge-alert",
+    "label": "badge alert",
+    "exportName": "BadgeAlertIcon"
+  },
+  {
+    "slug": "badge-percent",
+    "label": "badge percent",
+    "exportName": "BadgePercentIcon"
+  },
+  {
+    "slug": "ban",
+    "label": "ban",
+    "exportName": "BanIcon"
+  },
+  {
+    "slug": "banana",
+    "label": "banana",
+    "exportName": "BananaIcon"
+  },
+  {
+    "slug": "battery",
+    "label": "battery",
+    "exportName": "BatteryIcon"
+  },
+  {
+    "slug": "battery-charging",
+    "label": "battery charging",
+    "exportName": "BatteryChargingIcon"
+  },
+  {
+    "slug": "battery-full",
+    "label": "battery full",
+    "exportName": "BatteryFullIcon"
+  },
+  {
+    "slug": "battery-low",
+    "label": "battery low",
+    "exportName": "BatteryLowIcon"
+  },
+  {
+    "slug": "battery-medium",
+    "label": "battery medium",
+    "exportName": "BatteryMediumIcon"
+  },
+  {
+    "slug": "battery-plus",
+    "label": "battery plus",
+    "exportName": "BatteryPlusIcon"
+  },
+  {
+    "slug": "battery-warning",
+    "label": "battery warning",
+    "exportName": "BatteryWarningIcon"
+  },
+  {
+    "slug": "bell",
+    "label": "bell",
+    "exportName": "BellIcon"
+  },
+  {
+    "slug": "bell-electric",
+    "label": "bell electric",
+    "exportName": "BellElectricIcon"
+  },
+  {
+    "slug": "biceps-flexed",
+    "label": "biceps flexed",
+    "exportName": "BicepsFlexedIcon"
+  },
+  {
+    "slug": "blocks",
+    "label": "blocks",
+    "exportName": "BlocksIcon"
+  },
+  {
+    "slug": "bluetooth",
+    "label": "bluetooth",
+    "exportName": "BluetoothIcon"
+  },
+  {
+    "slug": "bluetooth-connected",
+    "label": "bluetooth connected",
+    "exportName": "BluetoothConnectedIcon"
+  },
+  {
+    "slug": "bluetooth-off",
+    "label": "bluetooth off",
+    "exportName": "BluetoothOffIcon"
+  },
+  {
+    "slug": "bluetooth-searching",
+    "label": "bluetooth searching",
+    "exportName": "BluetoothSearchingIcon"
+  },
+  {
+    "slug": "bold",
+    "label": "bold",
+    "exportName": "BoldIcon"
+  },
+  {
+    "slug": "bone",
+    "label": "bone",
+    "exportName": "BoneIcon"
+  },
+  {
+    "slug": "book-text",
+    "label": "book text",
+    "exportName": "BookTextIcon"
+  },
+  {
+    "slug": "bookmark",
+    "label": "bookmark",
+    "exportName": "BookmarkIcon"
+  },
+  {
+    "slug": "bookmark-check",
+    "label": "bookmark check",
+    "exportName": "BookmarkCheckIcon"
+  },
+  {
+    "slug": "bookmark-minus",
+    "label": "bookmark minus",
+    "exportName": "BookmarkMinusIcon"
+  },
+  {
+    "slug": "bookmark-plus",
+    "label": "bookmark plus",
+    "exportName": "BookmarkPlusIcon"
+  },
+  {
+    "slug": "bookmark-x",
+    "label": "bookmark x",
+    "exportName": "BookmarkXIcon"
+  },
+  {
+    "slug": "bot",
+    "label": "bot",
+    "exportName": "BotIcon"
+  },
+  {
+    "slug": "bot-message-square",
+    "label": "bot message square",
+    "exportName": "BotMessageSquareIcon"
+  },
+  {
+    "slug": "box",
+    "label": "box",
+    "exportName": "BoxIcon"
+  },
+  {
+    "slug": "boxes",
+    "label": "boxes",
+    "exportName": "BoxesIcon"
+  },
+  {
+    "slug": "brain",
+    "label": "brain",
+    "exportName": "BrainIcon"
+  },
+  {
+    "slug": "briefcase-business",
+    "label": "briefcase business",
+    "exportName": "BriefcaseBusinessIcon"
+  },
+  {
+    "slug": "calendar-check",
+    "label": "calendar check",
+    "exportName": "CalendarCheckIcon"
+  },
+  {
+    "slug": "calendar-check-2",
+    "label": "calendar check 2",
+    "exportName": "CalendarCheck2Icon"
+  },
+  {
+    "slug": "calendar-cog",
+    "label": "calendar cog",
+    "exportName": "CalendarCogIcon"
+  },
+  {
+    "slug": "calendar-days",
+    "label": "calendar days",
+    "exportName": "CalendarDaysIcon"
+  },
+  {
+    "slug": "cart",
+    "label": "cart",
+    "exportName": "CartIcon"
+  },
+  {
+    "slug": "cast",
+    "label": "cast",
+    "exportName": "CastIcon"
+  },
+  {
+    "slug": "cctv",
+    "label": "cctv",
+    "exportName": "CctvIcon"
+  },
+  {
+    "slug": "chart-bar-decreasing",
+    "label": "chart bar decreasing",
+    "exportName": "ChartBarDecreasingIcon"
+  },
+  {
+    "slug": "chart-bar-increasing",
+    "label": "chart bar increasing",
+    "exportName": "ChartBarIncreasingIcon"
+  },
+  {
+    "slug": "chart-column-decreasing",
+    "label": "chart column decreasing",
+    "exportName": "ChartColumnDecreasingIcon"
+  },
+  {
+    "slug": "chart-column-increasing",
+    "label": "chart column increasing",
+    "exportName": "ChartColumnIncreasingIcon"
+  },
+  {
+    "slug": "chart-line",
+    "label": "chart line",
+    "exportName": "ChartLineIcon"
+  },
+  {
+    "slug": "chart-no-axes-column-decreasing",
+    "label": "chart no axes column decreasing",
+    "exportName": "ChartNoAxesColumnDecreasingIcon"
+  },
+  {
+    "slug": "chart-no-axes-column-increasing",
+    "label": "chart no axes column increasing",
+    "exportName": "ChartNoAxesColumnIncreasingIcon"
+  },
+  {
+    "slug": "chart-pie",
+    "label": "chart pie",
+    "exportName": "ChartPieIcon"
+  },
+  {
+    "slug": "chart-scatter",
+    "label": "chart scatter",
+    "exportName": "ChartScatterIcon"
+  },
+  {
+    "slug": "chart-spline",
+    "label": "chart spline",
+    "exportName": "ChartSplineIcon"
+  },
+  {
+    "slug": "check",
+    "label": "check",
+    "exportName": "CheckIcon"
+  },
+  {
+    "slug": "check-check",
+    "label": "check check",
+    "exportName": "CheckCheckIcon"
+  },
+  {
+    "slug": "chess-bishop",
+    "label": "chess bishop",
+    "exportName": "ChessBishopIcon"
+  },
+  {
+    "slug": "chess-king",
+    "label": "chess king",
+    "exportName": "ChessKingIcon"
+  },
+  {
+    "slug": "chess-knight",
+    "label": "chess knight",
+    "exportName": "ChessKnightIcon"
+  },
+  {
+    "slug": "chess-pawn",
+    "label": "chess pawn",
+    "exportName": "ChessPawnIcon"
+  },
+  {
+    "slug": "chevron-down",
+    "label": "chevron down",
+    "exportName": "ChevronDownIcon"
+  },
+  {
+    "slug": "chevron-first",
+    "label": "chevron first",
+    "exportName": "ChevronFirstIcon"
+  },
+  {
+    "slug": "chevron-left",
+    "label": "chevron left",
+    "exportName": "ChevronLeftIcon"
+  },
+  {
+    "slug": "chevron-right",
+    "label": "chevron right",
+    "exportName": "ChevronRightIcon"
+  },
+  {
+    "slug": "chevron-up",
+    "label": "chevron up",
+    "exportName": "ChevronUpIcon"
+  },
+  {
+    "slug": "chevrons-down-up",
+    "label": "chevrons down up",
+    "exportName": "ChevronsDownUpIcon"
+  },
+  {
+    "slug": "chevrons-left-right",
+    "label": "chevrons left right",
+    "exportName": "ChevronsLeftRightIcon"
+  },
+  {
+    "slug": "chevrons-right-left",
+    "label": "chevrons right left",
+    "exportName": "ChevronsRightLeftIcon"
+  },
+  {
+    "slug": "chevrons-up-down",
+    "label": "chevrons up down",
+    "exportName": "ChevronsUpDownIcon"
+  },
+  {
+    "slug": "chrome",
+    "label": "chrome",
+    "exportName": "ChromeIcon"
+  },
+  {
+    "slug": "circle-check",
+    "label": "circle check",
+    "exportName": "CircleCheckIcon"
+  },
+  {
+    "slug": "circle-chevron-down",
+    "label": "circle chevron down",
+    "exportName": "CircleChevronDownIcon"
+  },
+  {
+    "slug": "circle-chevron-left",
+    "label": "circle chevron left",
+    "exportName": "CircleChevronLeftIcon"
+  },
+  {
+    "slug": "circle-chevron-right",
+    "label": "circle chevron right",
+    "exportName": "CircleChevronRightIcon"
+  },
+  {
+    "slug": "circle-chevron-up",
+    "label": "circle chevron up",
+    "exportName": "CircleChevronUpIcon"
+  },
+  {
+    "slug": "circle-dashed",
+    "label": "circle dashed",
+    "exportName": "CircleDashedIcon"
+  },
+  {
+    "slug": "circle-dollar-sign",
+    "label": "circle dollar sign",
+    "exportName": "CircleDollarSignIcon"
+  },
+  {
+    "slug": "circle-help",
+    "label": "circle help",
+    "exportName": "CircleHelpIcon"
+  },
+  {
+    "slug": "clap",
+    "label": "clap",
+    "exportName": "ClapIcon"
+  },
+  {
+    "slug": "clipboard-check",
+    "label": "clipboard check",
+    "exportName": "ClipboardCheckIcon"
+  },
+  {
+    "slug": "clock",
+    "label": "clock",
+    "exportName": "ClockIcon"
+  },
+  {
+    "slug": "cloud-cog",
+    "label": "cloud cog",
+    "exportName": "CloudCogIcon"
+  },
+  {
+    "slug": "cloud-download",
+    "label": "cloud download",
+    "exportName": "CloudDownloadIcon"
+  },
+  {
+    "slug": "cloud-lightning",
+    "label": "cloud lightning",
+    "exportName": "CloudLightningIcon"
+  },
+  {
+    "slug": "cloud-rain",
+    "label": "cloud rain",
+    "exportName": "CloudRainIcon"
+  },
+  {
+    "slug": "cloud-rain-wind",
+    "label": "cloud rain wind",
+    "exportName": "CloudRainWindIcon"
+  },
+  {
+    "slug": "cloud-snow",
+    "label": "cloud snow",
+    "exportName": "CloudSnowIcon"
+  },
+  {
+    "slug": "cloud-sun",
+    "label": "cloud sun",
+    "exportName": "CloudSunIcon"
+  },
+  {
+    "slug": "cloud-upload",
+    "label": "cloud upload",
+    "exportName": "CloudUploadIcon"
+  },
+  {
+    "slug": "coffee",
+    "label": "coffee",
+    "exportName": "CoffeeIcon"
+  },
+  {
+    "slug": "cog",
+    "label": "cog",
+    "exportName": "CogIcon"
+  },
+  {
+    "slug": "compass",
+    "label": "compass",
+    "exportName": "CompassIcon"
+  },
+  {
+    "slug": "concierge-bell",
+    "label": "concierge bell",
+    "exportName": "ConciergeBellIcon"
+  },
+  {
+    "slug": "connect",
+    "label": "connect",
+    "exportName": "ConnectIcon"
+  },
+  {
+    "slug": "construction",
+    "label": "construction",
+    "exportName": "ConstructionIcon"
+  },
+  {
+    "slug": "contrast",
+    "label": "contrast",
+    "exportName": "ContrastIcon"
+  },
+  {
+    "slug": "cooking-pot",
+    "label": "cooking pot",
+    "exportName": "CookingPotIcon"
+  },
+  {
+    "slug": "copy",
+    "label": "copy",
+    "exportName": "CopyIcon"
+  },
+  {
+    "slug": "corner-down-left",
+    "label": "corner down left",
+    "exportName": "CornerDownLeftIcon"
+  },
+  {
+    "slug": "corner-down-right",
+    "label": "corner down right",
+    "exportName": "CornerDownRightIcon"
+  },
+  {
+    "slug": "corner-left-down",
+    "label": "corner left down",
+    "exportName": "CornerLeftDownIcon"
+  },
+  {
+    "slug": "corner-left-up",
+    "label": "corner left up",
+    "exportName": "CornerLeftUpIcon"
+  },
+  {
+    "slug": "corner-right-down",
+    "label": "corner right down",
+    "exportName": "CornerRightDownIcon"
+  },
+  {
+    "slug": "corner-right-up",
+    "label": "corner right up",
+    "exportName": "CornerRightUpIcon"
+  },
+  {
+    "slug": "corner-up-left",
+    "label": "corner up left",
+    "exportName": "CornerUpLeftIcon"
+  },
+  {
+    "slug": "corner-up-right",
+    "label": "corner up right",
+    "exportName": "CornerUpRightIcon"
+  },
+  {
+    "slug": "cpu",
+    "label": "cpu",
+    "exportName": "CpuIcon"
+  },
+  {
+    "slug": "credit-card",
+    "label": "credit card",
+    "exportName": "CreditCardIcon"
+  },
+  {
+    "slug": "cup-soda",
+    "label": "cup soda",
+    "exportName": "CupSodaIcon"
+  },
+  {
+    "slug": "cursor-click",
+    "label": "cursor click",
+    "exportName": "CursorClickIcon"
+  },
+  {
+    "slug": "database-backup",
+    "label": "database backup",
+    "exportName": "DatabaseBackupIcon"
+  },
+  {
+    "slug": "delete",
+    "label": "delete",
+    "exportName": "DeleteIcon"
+  },
+  {
+    "slug": "disc-3",
+    "label": "disc 3",
+    "exportName": "Disc3Icon"
+  },
+  {
+    "slug": "discord",
+    "label": "discord",
+    "exportName": "DiscordIcon"
+  },
+  {
+    "slug": "dollar-sign",
+    "label": "dollar sign",
+    "exportName": "DollarSignIcon"
+  },
+  {
+    "slug": "download",
+    "label": "download",
+    "exportName": "DownloadIcon"
+  },
+  {
+    "slug": "downvote",
+    "label": "downvote",
+    "exportName": "DownvoteIcon"
+  },
+  {
+    "slug": "dribbble",
+    "label": "dribbble",
+    "exportName": "DribbbleIcon"
+  },
+  {
+    "slug": "droplet",
+    "label": "droplet",
+    "exportName": "DropletIcon"
+  },
+  {
+    "slug": "drum",
+    "label": "drum",
+    "exportName": "DrumIcon"
+  },
+  {
+    "slug": "earth",
+    "label": "earth",
+    "exportName": "EarthIcon"
+  },
+  {
+    "slug": "euro",
+    "label": "euro",
+    "exportName": "EuroIcon"
+  },
+  {
+    "slug": "ev-charger",
+    "label": "ev charger",
+    "exportName": "EvChargerIcon"
+  },
+  {
+    "slug": "expand",
+    "label": "expand",
+    "exportName": "ExpandIcon"
+  },
+  {
+    "slug": "eye",
+    "label": "eye",
+    "exportName": "EyeIcon"
+  },
+  {
+    "slug": "eye-off",
+    "label": "eye off",
+    "exportName": "EyeOffIcon"
+  },
+  {
+    "slug": "facebook",
+    "label": "facebook",
+    "exportName": "FacebookIcon"
+  },
+  {
+    "slug": "feather",
+    "label": "feather",
+    "exportName": "FeatherIcon"
+  },
+  {
+    "slug": "figma",
+    "label": "figma",
+    "exportName": "FigmaIcon"
+  },
+  {
+    "slug": "file-chart-line",
+    "label": "file chart line",
+    "exportName": "FileChartLineIcon"
+  },
+  {
+    "slug": "file-check",
+    "label": "file check",
+    "exportName": "FileCheckIcon"
+  },
+  {
+    "slug": "file-check-2",
+    "label": "file check 2",
+    "exportName": "FileCheck2Icon"
+  },
+  {
+    "slug": "file-cog",
+    "label": "file cog",
+    "exportName": "FileCogIcon"
+  },
+  {
+    "slug": "file-pen-line",
+    "label": "file pen line",
+    "exportName": "FilePenLineIcon"
+  },
+  {
+    "slug": "file-stack",
+    "label": "file stack",
+    "exportName": "FileStackIcon"
+  },
+  {
+    "slug": "file-text",
+    "label": "file text",
+    "exportName": "FileTextIcon"
+  },
+  {
+    "slug": "fingerprint",
+    "label": "fingerprint",
+    "exportName": "FingerprintIcon"
+  },
+  {
+    "slug": "fish-symbol",
+    "label": "fish symbol",
+    "exportName": "FishSymbolIcon"
+  },
+  {
+    "slug": "flame",
+    "label": "flame",
+    "exportName": "FlameIcon"
+  },
+  {
+    "slug": "flask",
+    "label": "flask",
+    "exportName": "FlaskIcon"
+  },
+  {
+    "slug": "folder-archive",
+    "label": "folder archive",
+    "exportName": "FolderArchiveIcon"
+  },
+  {
+    "slug": "folder-check",
+    "label": "folder check",
+    "exportName": "FolderCheckIcon"
+  },
+  {
+    "slug": "folder-clock",
+    "label": "folder clock",
+    "exportName": "FolderClockIcon"
+  },
+  {
+    "slug": "folder-code",
+    "label": "folder code",
+    "exportName": "FolderCodeIcon"
+  },
+  {
+    "slug": "folder-cog",
+    "label": "folder cog",
+    "exportName": "FolderCogIcon"
+  },
+  {
+    "slug": "folder-dot",
+    "label": "folder dot",
+    "exportName": "FolderDotIcon"
+  },
+  {
+    "slug": "folder-down",
+    "label": "folder down",
+    "exportName": "FolderDownIcon"
+  },
+  {
+    "slug": "folder-git",
+    "label": "folder git",
+    "exportName": "FolderGitIcon"
+  },
+  {
+    "slug": "folder-git-2",
+    "label": "folder git 2",
+    "exportName": "FolderGit2Icon"
+  },
+  {
+    "slug": "folder-heart",
+    "label": "folder heart",
+    "exportName": "FolderHeartIcon"
+  },
+  {
+    "slug": "folder-input",
+    "label": "folder input",
+    "exportName": "FolderInputIcon"
+  },
+  {
+    "slug": "folder-kanban",
+    "label": "folder kanban",
+    "exportName": "FolderKanbanIcon"
+  },
+  {
+    "slug": "folder-key",
+    "label": "folder key",
+    "exportName": "FolderKeyIcon"
+  },
+  {
+    "slug": "folder-lock",
+    "label": "folder lock",
+    "exportName": "FolderLockIcon"
+  },
+  {
+    "slug": "folder-minus",
+    "label": "folder minus",
+    "exportName": "FolderMinusIcon"
+  },
+  {
+    "slug": "folder-open",
+    "label": "folder open",
+    "exportName": "FolderOpenIcon"
+  },
+  {
+    "slug": "folder-output",
+    "label": "folder output",
+    "exportName": "FolderOutputIcon"
+  },
+  {
+    "slug": "folder-plus",
+    "label": "folder plus",
+    "exportName": "FolderPlusIcon"
+  },
+  {
+    "slug": "folder-root",
+    "label": "folder root",
+    "exportName": "FolderRootIcon"
+  },
+  {
+    "slug": "folder-sync",
+    "label": "folder sync",
+    "exportName": "FolderSyncIcon"
+  },
+  {
+    "slug": "folder-tree",
+    "label": "folder tree",
+    "exportName": "FolderTreeIcon"
+  },
+  {
+    "slug": "folder-up",
+    "label": "folder up",
+    "exportName": "FolderUpIcon"
+  },
+  {
+    "slug": "folder-x",
+    "label": "folder x",
+    "exportName": "FolderXIcon"
+  },
+  {
+    "slug": "folders",
+    "label": "folders",
+    "exportName": "FoldersIcon"
+  },
+  {
+    "slug": "frame",
+    "label": "frame",
+    "exportName": "FrameIcon"
+  },
+  {
+    "slug": "frown",
+    "label": "frown",
+    "exportName": "FrownIcon"
+  },
+  {
+    "slug": "gallery-horizontal-end",
+    "label": "gallery horizontal end",
+    "exportName": "GalleryHorizontalEndIcon"
+  },
+  {
+    "slug": "gallery-thumbnails",
+    "label": "gallery thumbnails",
+    "exportName": "GalleryThumbnailsIcon"
+  },
+  {
+    "slug": "gallery-vertical-end",
+    "label": "gallery vertical end",
+    "exportName": "GalleryVerticalEndIcon"
+  },
+  {
+    "slug": "gauge",
+    "label": "gauge",
+    "exportName": "GaugeIcon"
+  },
+  {
+    "slug": "gavel",
+    "label": "gavel",
+    "exportName": "GavelIcon"
+  },
+  {
+    "slug": "georgian-lari",
+    "label": "georgian lari",
+    "exportName": "GeorgianLariIcon"
+  },
+  {
+    "slug": "git-branch",
+    "label": "git branch",
+    "exportName": "GitBranchIcon"
+  },
+  {
+    "slug": "git-commit-horizontal",
+    "label": "git commit horizontal",
+    "exportName": "GitCommitHorizontalIcon"
+  },
+  {
+    "slug": "git-commit-vertical",
+    "label": "git commit vertical",
+    "exportName": "GitCommitVerticalIcon"
+  },
+  {
+    "slug": "git-compare",
+    "label": "git compare",
+    "exportName": "GitCompareIcon"
+  },
+  {
+    "slug": "git-compare-arrows",
+    "label": "git compare arrows",
+    "exportName": "GitCompareArrowsIcon"
+  },
+  {
+    "slug": "git-fork",
+    "label": "git fork",
+    "exportName": "GitForkIcon"
+  },
+  {
+    "slug": "git-graph",
+    "label": "git graph",
+    "exportName": "GitGraphIcon"
+  },
+  {
+    "slug": "git-merge",
+    "label": "git merge",
+    "exportName": "GitMergeIcon"
+  },
+  {
+    "slug": "git-pull-request",
+    "label": "git pull request",
+    "exportName": "GitPullRequestIcon"
+  },
+  {
+    "slug": "git-pull-request-closed",
+    "label": "git pull request closed",
+    "exportName": "GitPullRequestClosedIcon"
+  },
+  {
+    "slug": "git-pull-request-create",
+    "label": "git pull request create",
+    "exportName": "GitPullRequestCreateIcon"
+  },
+  {
+    "slug": "github",
+    "label": "github",
+    "exportName": "GithubIcon"
+  },
+  {
+    "slug": "gitlab",
+    "label": "gitlab",
+    "exportName": "GitlabIcon"
+  },
+  {
+    "slug": "graduation-cap",
+    "label": "graduation cap",
+    "exportName": "GraduationCapIcon"
+  },
+  {
+    "slug": "grip",
+    "label": "grip",
+    "exportName": "GripIcon"
+  },
+  {
+    "slug": "grip-horizontal",
+    "label": "grip horizontal",
+    "exportName": "GripHorizontalIcon"
+  },
+  {
+    "slug": "grip-vertical",
+    "label": "grip vertical",
+    "exportName": "GripVerticalIcon"
+  },
+  {
+    "slug": "hammer",
+    "label": "hammer",
+    "exportName": "HammerIcon"
+  },
+  {
+    "slug": "hand",
+    "label": "hand",
+    "exportName": "HandIcon"
+  },
+  {
+    "slug": "hand-coins",
+    "label": "hand coins",
+    "exportName": "HandCoinsIcon"
+  },
+  {
+    "slug": "hand-fist",
+    "label": "hand fist",
+    "exportName": "HandFistIcon"
+  },
+  {
+    "slug": "hand-grab",
+    "label": "hand grab",
+    "exportName": "HandGrabIcon"
+  },
+  {
+    "slug": "hand-heart",
+    "label": "hand heart",
+    "exportName": "HandHeartIcon"
+  },
+  {
+    "slug": "hand-helping",
+    "label": "hand helping",
+    "exportName": "HandHelpingIcon"
+  },
+  {
+    "slug": "hand-metal",
+    "label": "hand metal",
+    "exportName": "HandMetalIcon"
+  },
+  {
+    "slug": "hard-drive-download",
+    "label": "hard drive download",
+    "exportName": "HardDriveDownloadIcon"
+  },
+  {
+    "slug": "hard-drive-upload",
+    "label": "hard drive upload",
+    "exportName": "HardDriveUploadIcon"
+  },
+  {
+    "slug": "heart",
+    "label": "heart",
+    "exportName": "HeartIcon"
+  },
+  {
+    "slug": "heart-handshake",
+    "label": "heart handshake",
+    "exportName": "HeartHandshakeIcon"
+  },
+  {
+    "slug": "heart-pulse",
+    "label": "heart pulse",
+    "exportName": "HeartPulseIcon"
+  },
+  {
+    "slug": "history",
+    "label": "history",
+    "exportName": "HistoryIcon"
+  },
+  {
+    "slug": "home",
+    "label": "home",
+    "exportName": "HomeIcon"
+  },
+  {
+    "slug": "hourglass",
+    "label": "hourglass",
+    "exportName": "HourglassIcon"
+  },
+  {
+    "slug": "id-card",
+    "label": "id card",
+    "exportName": "IdCardIcon"
+  },
+  {
+    "slug": "indian-rupee",
+    "label": "indian rupee",
+    "exportName": "IndianRupeeIcon"
+  },
+  {
+    "slug": "instagram",
+    "label": "instagram",
+    "exportName": "InstagramIcon"
+  },
+  {
+    "slug": "italic",
+    "label": "italic",
+    "exportName": "ItalicIcon"
+  },
+  {
+    "slug": "japanese-yen",
+    "label": "japanese yen",
+    "exportName": "JapaneseYenIcon"
+  },
+  {
+    "slug": "key",
+    "label": "key",
+    "exportName": "KeyIcon"
+  },
+  {
+    "slug": "key-circle",
+    "label": "key circle",
+    "exportName": "KeyCircleIcon"
+  },
+  {
+    "slug": "key-square",
+    "label": "key square",
+    "exportName": "KeySquareIcon"
+  },
+  {
+    "slug": "keyboard",
+    "label": "keyboard",
+    "exportName": "KeyboardIcon"
+  },
+  {
+    "slug": "languages",
+    "label": "languages",
+    "exportName": "LanguagesIcon"
+  },
+  {
+    "slug": "laptop-minimal-check",
+    "label": "laptop minimal check",
+    "exportName": "LaptopMinimalCheckIcon"
+  },
+  {
+    "slug": "laugh",
+    "label": "laugh",
+    "exportName": "LaughIcon"
+  },
+  {
+    "slug": "layers",
+    "label": "layers",
+    "exportName": "LayersIcon"
+  },
+  {
+    "slug": "layout-grid",
+    "label": "layout grid",
+    "exportName": "LayoutGridIcon"
+  },
+  {
+    "slug": "layout-panel-top",
+    "label": "layout panel top",
+    "exportName": "LayoutPanelTopIcon"
+  },
+  {
+    "slug": "link",
+    "label": "link",
+    "exportName": "LinkIcon"
+  },
+  {
+    "slug": "linkedin",
+    "label": "linkedin",
+    "exportName": "LinkedinIcon"
+  },
+  {
+    "slug": "loader",
+    "label": "loader",
+    "exportName": "LoaderIcon"
+  },
+  {
+    "slug": "loader-circle",
+    "label": "loader circle",
+    "exportName": "LoaderCircleIcon"
+  },
+  {
+    "slug": "loader-pinwheel",
+    "label": "loader pinwheel",
+    "exportName": "LoaderPinwheelIcon"
+  },
+  {
+    "slug": "lock",
+    "label": "lock",
+    "exportName": "LockIcon"
+  },
+  {
+    "slug": "lock-keyhole",
+    "label": "lock keyhole",
+    "exportName": "LockKeyholeIcon"
+  },
+  {
+    "slug": "lock-keyhole-open",
+    "label": "lock keyhole open",
+    "exportName": "LockKeyholeOpenIcon"
+  },
+  {
+    "slug": "lock-open",
+    "label": "lock open",
+    "exportName": "LockOpenIcon"
+  },
+  {
+    "slug": "login",
+    "label": "login",
+    "exportName": "LoginIcon"
+  },
+  {
+    "slug": "logout",
+    "label": "logout",
+    "exportName": "LogoutIcon"
+  },
+  {
+    "slug": "mail-check",
+    "label": "mail check",
+    "exportName": "MailCheckIcon"
+  },
+  {
+    "slug": "mailbox",
+    "label": "mailbox",
+    "exportName": "MailboxIcon"
+  },
+  {
+    "slug": "map-pin",
+    "label": "map pin",
+    "exportName": "MapPinIcon"
+  },
+  {
+    "slug": "map-pin-check",
+    "label": "map pin check",
+    "exportName": "MapPinCheckIcon"
+  },
+  {
+    "slug": "map-pin-check-inside",
+    "label": "map pin check inside",
+    "exportName": "MapPinCheckInsideIcon"
+  },
+  {
+    "slug": "map-pin-house",
+    "label": "map pin house",
+    "exportName": "MapPinHouseIcon"
+  },
+  {
+    "slug": "map-pin-minus",
+    "label": "map pin minus",
+    "exportName": "MapPinMinusIcon"
+  },
+  {
+    "slug": "map-pin-minus-inside",
+    "label": "map pin minus inside",
+    "exportName": "MapPinMinusInsideIcon"
+  },
+  {
+    "slug": "map-pin-off",
+    "label": "map pin off",
+    "exportName": "MapPinOffIcon"
+  },
+  {
+    "slug": "map-pin-plus",
+    "label": "map pin plus",
+    "exportName": "MapPinPlusIcon"
+  },
+  {
+    "slug": "map-pin-plus-inside",
+    "label": "map pin plus inside",
+    "exportName": "MapPinPlusInsideIcon"
+  },
+  {
+    "slug": "map-pin-x-inside",
+    "label": "map pin x inside",
+    "exportName": "MapPinXInsideIcon"
+  },
+  {
+    "slug": "maximize",
+    "label": "maximize",
+    "exportName": "MaximizeIcon"
+  },
+  {
+    "slug": "maximize-2",
+    "label": "maximize 2",
+    "exportName": "Maximize2Icon"
+  },
+  {
+    "slug": "meh",
+    "label": "meh",
+    "exportName": "MehIcon"
+  },
+  {
+    "slug": "menu",
+    "label": "menu",
+    "exportName": "MenuIcon"
+  },
+  {
+    "slug": "message-circle",
+    "label": "message circle",
+    "exportName": "MessageCircleIcon"
+  },
+  {
+    "slug": "message-circle-check",
+    "label": "message circle check",
+    "exportName": "MessageCircleCheckIcon"
+  },
+  {
+    "slug": "message-circle-dashed",
+    "label": "message circle dashed",
+    "exportName": "MessageCircleDashedIcon"
+  },
+  {
+    "slug": "message-circle-more",
+    "label": "message circle more",
+    "exportName": "MessageCircleMoreIcon"
+  },
+  {
+    "slug": "message-circle-plus",
+    "label": "message circle plus",
+    "exportName": "MessageCirclePlusIcon"
+  },
+  {
+    "slug": "message-circle-x",
+    "label": "message circle x",
+    "exportName": "MessageCircleXIcon"
+  },
+  {
+    "slug": "message-square",
+    "label": "message square",
+    "exportName": "MessageSquareIcon"
+  },
+  {
+    "slug": "message-square-check",
+    "label": "message square check",
+    "exportName": "MessageSquareCheckIcon"
+  },
+  {
+    "slug": "message-square-dashed",
+    "label": "message square dashed",
+    "exportName": "MessageSquareDashedIcon"
+  },
+  {
+    "slug": "message-square-more",
+    "label": "message square more",
+    "exportName": "MessageSquareMoreIcon"
+  },
+  {
+    "slug": "message-square-plus",
+    "label": "message square plus",
+    "exportName": "MessageSquarePlusIcon"
+  },
+  {
+    "slug": "message-square-x",
+    "label": "message square x",
+    "exportName": "MessageSquareXIcon"
+  },
+  {
+    "slug": "mic",
+    "label": "mic",
+    "exportName": "MicIcon"
+  },
+  {
+    "slug": "mic-off",
+    "label": "mic off",
+    "exportName": "MicOffIcon"
+  },
+  {
+    "slug": "minimize",
+    "label": "minimize",
+    "exportName": "MinimizeIcon"
+  },
+  {
+    "slug": "monitor-check",
+    "label": "monitor check",
+    "exportName": "MonitorCheckIcon"
+  },
+  {
+    "slug": "moon",
+    "label": "moon",
+    "exportName": "MoonIcon"
+  },
+  {
+    "slug": "nfc",
+    "label": "nfc",
+    "exportName": "NfcIcon"
+  },
+  {
+    "slug": "panel-left-close",
+    "label": "panel left close",
+    "exportName": "PanelLeftCloseIcon"
+  },
+  {
+    "slug": "panel-left-open",
+    "label": "panel left open",
+    "exportName": "PanelLeftOpenIcon"
+  },
+  {
+    "slug": "panel-right-open",
+    "label": "panel right open",
+    "exportName": "PanelRightOpenIcon"
+  },
+  {
+    "slug": "party-popper",
+    "label": "party popper",
+    "exportName": "PartyPopperIcon"
+  },
+  {
+    "slug": "pause",
+    "label": "pause",
+    "exportName": "PauseIcon"
+  },
+  {
+    "slug": "pen-tool",
+    "label": "pen tool",
+    "exportName": "PenToolIcon"
+  },
+  {
+    "slug": "philippine-peso",
+    "label": "philippine peso",
+    "exportName": "PhilippinePesoIcon"
+  },
+  {
+    "slug": "phone",
+    "label": "phone",
+    "exportName": "PhoneIcon"
+  },
+  {
+    "slug": "phone-call",
+    "label": "phone call",
+    "exportName": "PhoneCallIcon"
+  },
+  {
+    "slug": "phone-forwarded",
+    "label": "phone forwarded",
+    "exportName": "PhoneForwardedIcon"
+  },
+  {
+    "slug": "phone-incoming",
+    "label": "phone incoming",
+    "exportName": "PhoneIncomingIcon"
+  },
+  {
+    "slug": "phone-missed",
+    "label": "phone missed",
+    "exportName": "PhoneMissedIcon"
+  },
+  {
+    "slug": "pickaxe",
+    "label": "pickaxe",
+    "exportName": "PickaxeIcon"
+  },
+  {
+    "slug": "play",
+    "label": "play",
+    "exportName": "PlayIcon"
+  },
+  {
+    "slug": "plug-zap",
+    "label": "plug zap",
+    "exportName": "PlugZapIcon"
+  },
+  {
+    "slug": "plus",
+    "label": "plus",
+    "exportName": "PlusIcon"
+  },
+  {
+    "slug": "pound-sterling",
+    "label": "pound sterling",
+    "exportName": "PoundSterlingIcon"
+  },
+  {
+    "slug": "rabbit",
+    "label": "rabbit",
+    "exportName": "RabbitIcon"
+  },
+  {
+    "slug": "radio",
+    "label": "radio",
+    "exportName": "RadioIcon"
+  },
+  {
+    "slug": "radio-tower",
+    "label": "radio tower",
+    "exportName": "RadioTowerIcon"
+  },
+  {
+    "slug": "receipt",
+    "label": "receipt",
+    "exportName": "ReceiptIcon"
+  },
+  {
+    "slug": "receipt-cent",
+    "label": "receipt cent",
+    "exportName": "ReceiptCentIcon"
+  },
+  {
+    "slug": "receipt-euro",
+    "label": "receipt euro",
+    "exportName": "ReceiptEuroIcon"
+  },
+  {
+    "slug": "receipt-indian-rupee",
+    "label": "receipt indian rupee",
+    "exportName": "ReceiptIndianRupeeIcon"
+  },
+  {
+    "slug": "receipt-japanese-yen",
+    "label": "receipt japanese yen",
+    "exportName": "ReceiptJapaneseYenIcon"
+  },
+  {
+    "slug": "receipt-pound-sterling",
+    "label": "receipt pound sterling",
+    "exportName": "ReceiptPoundSterlingIcon"
+  },
+  {
+    "slug": "receipt-russian-ruble",
+    "label": "receipt russian ruble",
+    "exportName": "ReceiptRussianRubleIcon"
+  },
+  {
+    "slug": "receipt-swiss-franc",
+    "label": "receipt swiss franc",
+    "exportName": "ReceiptSwissFrancIcon"
+  },
+  {
+    "slug": "receipt-text",
+    "label": "receipt text",
+    "exportName": "ReceiptTextIcon"
+  },
+  {
+    "slug": "receipt-turkish-lira",
+    "label": "receipt turkish lira",
+    "exportName": "ReceiptTurkishLiraIcon"
+  },
+  {
+    "slug": "redo",
+    "label": "redo",
+    "exportName": "RedoIcon"
+  },
+  {
+    "slug": "redo-dot",
+    "label": "redo dot",
+    "exportName": "RedoDotIcon"
+  },
+  {
+    "slug": "refresh-ccw",
+    "label": "refresh ccw",
+    "exportName": "RefreshCcwIcon"
+  },
+  {
+    "slug": "refresh-ccw-dot",
+    "label": "refresh ccw dot",
+    "exportName": "RefreshCcwDotIcon"
+  },
+  {
+    "slug": "refresh-cw",
+    "label": "refresh cw",
+    "exportName": "RefreshCwIcon"
+  },
+  {
+    "slug": "refresh-cw-off",
+    "label": "refresh cw off",
+    "exportName": "RefreshCwOffIcon"
+  },
+  {
+    "slug": "rocket",
+    "label": "rocket",
+    "exportName": "RocketIcon"
+  },
+  {
+    "slug": "rocking-chair",
+    "label": "rocking chair",
+    "exportName": "RockingChairIcon"
+  },
+  {
+    "slug": "roller-coaster",
+    "label": "roller coaster",
+    "exportName": "RollerCoasterIcon"
+  },
+  {
+    "slug": "rotate-ccw",
+    "label": "rotate ccw",
+    "exportName": "RotateCcwIcon"
+  },
+  {
+    "slug": "rotate-cw",
+    "label": "rotate cw",
+    "exportName": "RotateCwIcon"
+  },
+  {
+    "slug": "route",
+    "label": "route",
+    "exportName": "RouteIcon"
+  },
+  {
+    "slug": "russian-ruble",
+    "label": "russian ruble",
+    "exportName": "RussianRubleIcon"
+  },
+  {
+    "slug": "saudi-riyal",
+    "label": "saudi riyal",
+    "exportName": "SaudiRiyalIcon"
+  },
+  {
+    "slug": "scan-face",
+    "label": "scan face",
+    "exportName": "ScanFaceIcon"
+  },
+  {
+    "slug": "scan-text",
+    "label": "scan text",
+    "exportName": "ScanTextIcon"
+  },
+  {
+    "slug": "search",
+    "label": "search",
+    "exportName": "SearchIcon"
+  },
+  {
+    "slug": "send",
+    "label": "send",
+    "exportName": "SendIcon"
+  },
+  {
+    "slug": "settings",
+    "label": "settings",
+    "exportName": "SettingsIcon"
+  },
+  {
+    "slug": "shield-check",
+    "label": "shield check",
+    "exportName": "ShieldCheckIcon"
+  },
+  {
+    "slug": "ship",
+    "label": "ship",
+    "exportName": "ShipIcon"
+  },
+  {
+    "slug": "shower-head",
+    "label": "shower head",
+    "exportName": "ShowerHeadIcon"
+  },
+  {
+    "slug": "shrink",
+    "label": "shrink",
+    "exportName": "ShrinkIcon"
+  },
+  {
+    "slug": "sliders-horizontal",
+    "label": "sliders horizontal",
+    "exportName": "SlidersHorizontalIcon"
+  },
+  {
+    "slug": "smartphone-charging",
+    "label": "smartphone charging",
+    "exportName": "SmartphoneChargingIcon"
+  },
+  {
+    "slug": "smartphone-nfc",
+    "label": "smartphone nfc",
+    "exportName": "SmartphoneNfcIcon"
+  },
+  {
+    "slug": "smile",
+    "label": "smile",
+    "exportName": "SmileIcon"
+  },
+  {
+    "slug": "smile-plus",
+    "label": "smile plus",
+    "exportName": "SmilePlusIcon"
+  },
+  {
+    "slug": "snowflake",
+    "label": "snowflake",
+    "exportName": "SnowflakeIcon"
+  },
+  {
+    "slug": "sparkles",
+    "label": "sparkles",
+    "exportName": "SparklesIcon"
+  },
+  {
+    "slug": "square-activity",
+    "label": "square activity",
+    "exportName": "SquareActivityIcon"
+  },
+  {
+    "slug": "square-arrow-down",
+    "label": "square arrow down",
+    "exportName": "SquareArrowDownIcon"
+  },
+  {
+    "slug": "square-arrow-left",
+    "label": "square arrow left",
+    "exportName": "SquareArrowLeftIcon"
+  },
+  {
+    "slug": "square-arrow-right",
+    "label": "square arrow right",
+    "exportName": "SquareArrowRightIcon"
+  },
+  {
+    "slug": "square-arrow-up",
+    "label": "square arrow up",
+    "exportName": "SquareArrowUpIcon"
+  },
+  {
+    "slug": "square-chevron-down",
+    "label": "square chevron down",
+    "exportName": "SquareChevronDownIcon"
+  },
+  {
+    "slug": "square-chevron-left",
+    "label": "square chevron left",
+    "exportName": "SquareChevronLeftIcon"
+  },
+  {
+    "slug": "square-chevron-right",
+    "label": "square chevron right",
+    "exportName": "SquareChevronRightIcon"
+  },
+  {
+    "slug": "square-chevron-up",
+    "label": "square chevron up",
+    "exportName": "SquareChevronUpIcon"
+  },
+  {
+    "slug": "square-pen",
+    "label": "square pen",
+    "exportName": "SquarePenIcon"
+  },
+  {
+    "slug": "square-stack",
+    "label": "square stack",
+    "exportName": "SquareStackIcon"
+  },
+  {
+    "slug": "stamp",
+    "label": "stamp",
+    "exportName": "StampIcon"
+  },
+  {
+    "slug": "stethoscope",
+    "label": "stethoscope",
+    "exportName": "StethoscopeIcon"
+  },
+  {
+    "slug": "sun",
+    "label": "sun",
+    "exportName": "SunIcon"
+  },
+  {
+    "slug": "sun-dim",
+    "label": "sun dim",
+    "exportName": "SunDimIcon"
+  },
+  {
+    "slug": "sun-medium",
+    "label": "sun medium",
+    "exportName": "SunMediumIcon"
+  },
+  {
+    "slug": "sun-moon",
+    "label": "sun moon",
+    "exportName": "SunMoonIcon"
+  },
+  {
+    "slug": "sunset",
+    "label": "sunset",
+    "exportName": "SunsetIcon"
+  },
+  {
+    "slug": "swiss-franc",
+    "label": "swiss franc",
+    "exportName": "SwissFrancIcon"
+  },
+  {
+    "slug": "syringe",
+    "label": "syringe",
+    "exportName": "SyringeIcon"
+  },
+  {
+    "slug": "telescope",
+    "label": "telescope",
+    "exportName": "TelescopeIcon"
+  },
+  {
+    "slug": "terminal",
+    "label": "terminal",
+    "exportName": "TerminalIcon"
+  },
+  {
+    "slug": "thermometer",
+    "label": "thermometer",
+    "exportName": "ThermometerIcon"
+  },
+  {
+    "slug": "timer",
+    "label": "timer",
+    "exportName": "TimerIcon"
+  },
+  {
+    "slug": "tornado",
+    "label": "tornado",
+    "exportName": "TornadoIcon"
+  },
+  {
+    "slug": "train-track",
+    "label": "train track",
+    "exportName": "TrainTrackIcon"
+  },
+  {
+    "slug": "trending-down",
+    "label": "trending down",
+    "exportName": "TrendingDownIcon"
+  },
+  {
+    "slug": "trending-up",
+    "label": "trending up",
+    "exportName": "TrendingUpIcon"
+  },
+  {
+    "slug": "trending-up-down",
+    "label": "trending up down",
+    "exportName": "TrendingUpDownIcon"
+  },
+  {
+    "slug": "truck",
+    "label": "truck",
+    "exportName": "TruckIcon"
+  },
+  {
+    "slug": "turkish-lira",
+    "label": "turkish lira",
+    "exportName": "TurkishLiraIcon"
+  },
+  {
+    "slug": "twitch",
+    "label": "twitch",
+    "exportName": "TwitchIcon"
+  },
+  {
+    "slug": "twitter",
+    "label": "twitter",
+    "exportName": "TwitterIcon"
+  },
+  {
+    "slug": "underline",
+    "label": "underline",
+    "exportName": "UnderlineIcon"
+  },
+  {
+    "slug": "undo",
+    "label": "undo",
+    "exportName": "UndoIcon"
+  },
+  {
+    "slug": "undo-dot",
+    "label": "undo dot",
+    "exportName": "UndoDotIcon"
+  },
+  {
+    "slug": "upload",
+    "label": "upload",
+    "exportName": "UploadIcon"
+  },
+  {
+    "slug": "upvote",
+    "label": "upvote",
+    "exportName": "UpvoteIcon"
+  },
+  {
+    "slug": "user",
+    "label": "user",
+    "exportName": "UserIcon"
+  },
+  {
+    "slug": "user-check",
+    "label": "user check",
+    "exportName": "UserCheckIcon"
+  },
+  {
+    "slug": "user-round-check",
+    "label": "user round check",
+    "exportName": "UserRoundCheckIcon"
+  },
+  {
+    "slug": "user-round-plus",
+    "label": "user round plus",
+    "exportName": "UserRoundPlusIcon"
+  },
+  {
+    "slug": "users",
+    "label": "users",
+    "exportName": "UsersIcon"
+  },
+  {
+    "slug": "vibrate",
+    "label": "vibrate",
+    "exportName": "VibrateIcon"
+  },
+  {
+    "slug": "volume",
+    "label": "volume",
+    "exportName": "VolumeIcon"
+  },
+  {
+    "slug": "wallet",
+    "label": "wallet",
+    "exportName": "WalletIcon"
+  },
+  {
+    "slug": "washing-machine",
+    "label": "washing machine",
+    "exportName": "WashingMachineIcon"
+  },
+  {
+    "slug": "waves",
+    "label": "waves",
+    "exportName": "WavesIcon"
+  },
+  {
+    "slug": "waves-ladder",
+    "label": "waves ladder",
+    "exportName": "WavesLadderIcon"
+  },
+  {
+    "slug": "waypoints",
+    "label": "waypoints",
+    "exportName": "WaypointsIcon"
+  },
+  {
+    "slug": "webhook",
+    "label": "webhook",
+    "exportName": "WebhookIcon"
+  },
+  {
+    "slug": "wifi",
+    "label": "wifi",
+    "exportName": "WifiIcon"
+  },
+  {
+    "slug": "wifi-low",
+    "label": "wifi low",
+    "exportName": "WifiLowIcon"
+  },
+  {
+    "slug": "wind",
+    "label": "wind",
+    "exportName": "WindIcon"
+  },
+  {
+    "slug": "wind-arrow-down",
+    "label": "wind arrow down",
+    "exportName": "WindArrowDownIcon"
+  },
+  {
+    "slug": "workflow",
+    "label": "workflow",
+    "exportName": "WorkflowIcon"
+  },
+  {
+    "slug": "wrench",
+    "label": "wrench",
+    "exportName": "WrenchIcon"
+  },
+  {
+    "slug": "x",
+    "label": "x",
+    "exportName": "XIcon"
+  },
+  {
+    "slug": "youtube",
+    "label": "youtube",
+    "exportName": "YoutubeIcon"
+  },
+  {
+    "slug": "zap",
+    "label": "zap",
+    "exportName": "ZapIcon"
+  },
+  {
+    "slug": "zap-off",
+    "label": "zap off",
+    "exportName": "ZapOffIcon"
+  }
+]

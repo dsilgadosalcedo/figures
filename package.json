@@ -1,0 +1,35 @@
+{
+  "name": "figures-gallery",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "portless": "figures",
+  "scripts": {
+    "dev": "portless figures vite",
+    "dev:plain": "vite",
+    "prebuild": "node scripts/sync-lucide-icons.mjs",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "extract": "node scripts/extract-svgs.mjs",
+    "normalize": "node scripts/normalize-svgs.mjs",
+    "sync:lucide": "node scripts/sync-lucide-icons.mjs",
+    "sync:lucide:force": "node scripts/sync-lucide-icons.mjs --force"
+  },
+  "packageManager": "pnpm@11.1.1",
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  },
+  "dependencies": {
+    "motion": "^12.38.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "portless": "^0.13.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}

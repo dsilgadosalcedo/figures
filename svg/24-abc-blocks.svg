@@ -1,0 +1,28 @@
+<svg width="38" height="28" viewBox="0 0 38 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(-100 -350)">
+  <!-- Block A - left -->
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M103.0 359.0L103.0 373.0L115.0 373.0L115.0 359.0L103.0 359.0" fill="white"/>
+  <path d="M103.2 358.5C103.0 362.0 103.0 367.5 103.0 371.5C103.0 375.5 103.5 374.5 106.0 374.5C108.5 374.5 112.5 374.5 114.5 374.0C116.5 373.5 116.0 372.0 116.0 368.5C116.0 365.0 116.0 361.0 115.5 359.0C115.0 357.0 114.0 357.5 112.0 357.8C110.0 358.1 105.5 358.5 103.5 358.5" stroke="#99D5FF" stroke-linecap="round"/>
+  <!-- Letter A -->
+  <path d="M107.5 370.5L109.0 362.5L110.5 370.5M108.0 367.5L110.5 367.5" stroke="#99D5FF" stroke-width="0.5" stroke-linecap="round"/>
+
+  <!-- Block B - center, slightly higher -->
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M115.0 355.0L115.0 369.0L127.0 369.0L127.0 355.0L115.0 355.0" fill="#FFF0F0"/>
+  <path d="M115.2 354.5C115.0 358.0 115.0 363.5 115.0 367.5C115.0 371.5 115.5 370.5 118.0 370.5C120.5 370.5 124.5 370.5 126.5 370.0C128.5 369.5 128.0 368.0 128.0 364.5C128.0 361.0 128.0 357.0 127.5 355.0C127.0 353.0 126.0 353.5 124.0 353.8C122.0 354.1 117.5 354.5 115.5 354.5" stroke="#FFDAD6" stroke-linecap="round"/>
+  <!-- Letter B -->
+  <path d="M119.5 366.5L119.5 358.5L122.0 358.5C123.0 358.5 123.5 359.5 123.0 360.5C122.5 361.5 121.0 361.8 120.0 362.0C121.5 362.0 123.5 362.5 123.5 363.5C123.5 364.5 122.5 365.5 121.5 366.0C120.5 366.5 119.5 366.5 119.5 366.5" stroke="#FFDAD6" stroke-width="0.5" stroke-linecap="round"/>
+
+  <!-- Block C - right -->
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M127.0 357.0L127.0 371.0L139.0 371.0L139.0 357.0L127.0 357.0" fill="#EDE7F6"/>
+  <path d="M127.2 356.5C127.0 360.0 127.0 365.5 127.0 369.5C127.0 373.5 127.5 372.5 130.0 372.5C132.5 372.5 136.5 372.5 138.5 372.0C140.5 371.5 140.0 370.0 140.0 366.5C140.0 363.0 140.0 359.0 139.5 357.0C139.0 355.0 138.0 355.5 136.0 355.8C134.0 356.1 129.5 356.5 127.5 356.5" stroke="#6965DB" stroke-linecap="round"/>
+  <!-- Letter C -->
+  <path d="M135.5 360.5C134.5 359.5 132.5 359.2 131.5 360.0C130.5 360.8 130.0 362.5 130.0 364.0C130.0 365.5 130.5 367.2 131.5 368.0C132.5 368.8 134.5 368.5 135.5 367.5" stroke="#6965DB" stroke-width="0.5" stroke-linecap="round"/>
+
+  <!-- Block A top face perspective hint -->
+  <path d="M103.5 358.5L105.0 356.5L117.0 356.5L115.5 358.5" stroke="#99D5FF" stroke-width="0.3" stroke-linecap="round"/>
+  <!-- Block B top face perspective hint -->
+  <path d="M115.5 354.5L117.0 352.5L129.0 352.5L127.5 354.5" stroke="#FFDAD6" stroke-width="0.3" stroke-linecap="round"/>
+  <!-- Block C top face perspective hint -->
+  <path d="M127.5 356.5L129.0 354.5L141.0 354.5L139.5 356.5" stroke="#6965DB" stroke-width="0.3" stroke-linecap="round"/>
+</g>
+</svg>

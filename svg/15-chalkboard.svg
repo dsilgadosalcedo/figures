@@ -1,0 +1,21 @@
+<svg width="42" height="35" viewBox="0 0 42 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(-500 -200)">
+  <!-- Board frame -->
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M504.5 203.2L504.2 227.5L537.8 227.5L538.0 203.2L504.5 203.2" fill="#2D2D3A"/>
+  <path d="M504.2 202.8C511.5 202.5 524.8 202.2 532.5 202.5C540.2 202.8 539.5 203.0 539.8 204.5C540.1 206.0 540.0 215.5 539.5 222.0C539.0 228.5 538.5 228.8 536.0 229.0C533.5 229.2 518.8 229.2 510.5 229.0C502.2 228.8 503.0 228.5 503.2 226.5C503.4 224.5 503.5 213.0 503.8 207.5C504.1 202.0 504.5 202.5 505.0 202.8" stroke="#1B1B1F" stroke-linecap="round"/>
+  <!-- Board ledge -->
+  <path d="M502.8 228.5C508.5 228.8 524.0 229.0 532.5 229.0C541.0 229.0 540.5 229.2 540.2 229.8C539.9 230.4 539.0 231.0 536.5 231.2C534.0 231.4 518.0 231.5 510.0 231.2C502.0 230.9 502.2 230.5 502.5 229.8C502.8 229.1 503.5 228.5 503.8 228.5" stroke="#1B1B1F" stroke-linecap="round"/>
+  <!-- Chalk piece on ledge -->
+  <path d="M530.5 229.5C531.0 229.2 532.5 229.0 533.8 229.2C535.1 229.4 535.5 229.8 535.2 230.2C534.9 230.6 533.5 230.8 532.2 230.8C530.9 230.8 530.0 230.2 530.2 229.8" stroke="#99D5FF" stroke-width="0.5" stroke-linecap="round"/>
+  <!-- Board writing - math equation -->
+  <path d="M508.5 208.5C509.5 208.2 511.0 209.5 512.0 210.5C513.0 211.5 513.5 212.0 512.5 212.5C511.5 213.0 509.5 213.2 508.8 212.5" stroke="#99D5FF" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M514.5 210.5L518.5 210.5M516.5 208.5L516.5 212.5" stroke="#99D5FF" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M520.5 208.5C521.5 208.2 523.0 209.5 523.5 210.5C524.0 211.5 523.5 212.5 522.5 213.0C521.5 213.5 520.0 213.0 519.8 212.0" stroke="#99D5FF" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M525.5 210.0L530.0 210.0" stroke="#99D5FF" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M531.5 208.2C532.5 208.5 534.0 209.2 534.5 210.5C535.0 211.8 534.0 213.0 532.5 213.2C531.0 213.4 530.0 212.5 530.0 211.5" stroke="#99D5FF" stroke-width="0.4" stroke-linecap="round"/>
+  <!-- Board writing - text lines -->
+  <path d="M508.0 217.5C510.5 217.0 515.0 216.8 520.5 217.2M508.5 220.5C511.0 220.0 516.5 219.8 523.0 220.2M509.0 223.5C511.5 223.0 515.8 222.8 519.0 223.2" stroke="#A2F1A6" stroke-width="0.3" stroke-linecap="round"/>
+  <!-- Board legs -->
+  <path d="M506.5 231.0L505.0 234.5M535.5 231.0L537.0 234.5" stroke="#1B1B1F" stroke-linecap="round"/>
+</g>
+</svg>
